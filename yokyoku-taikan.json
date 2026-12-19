@@ -36,6 +36,498 @@
  "translation": {
   "count": 694
  },
+ "toc": [
+  {
+   "id": "yokyoku-taikan-0001",
+   "t": "第一巻",
+   "l": 1
+  },
+  {
+   "id": "yokyoku-taikan-0001",
+   "t": "翁",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0004",
+   "t": "鸚鵡小町",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0010",
+   "t": "阿漕",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0019",
+   "t": "蘆刈",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0027",
+   "t": "飛鳥川",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0033",
+   "t": "安宅",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0043",
+   "t": "安達原",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0053",
+   "t": "敦盛",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0062",
+   "t": "淡路",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0070",
+   "t": "葵上",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0078",
+   "t": "海士",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0087",
+   "t": "綾鼓",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0094",
+   "t": "嵐山",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0100",
+   "t": "蟻通",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0107",
+   "t": "藍染川",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0116",
+   "t": "碇潛",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0123",
+   "t": "生田敦盛",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0130",
+   "t": "一角仙人",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0137",
+   "t": "岩船",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0144",
+   "t": "鵜飼",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0152",
+   "t": "浮舟",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0160",
+   "t": "雨月",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0166",
+   "t": "右近",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0174",
+   "t": "歌占",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0179",
+   "t": "內外詣",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0184",
+   "t": "善知鳥",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0192",
+   "t": "采女",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0200",
+   "t": "鵜祭",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0207",
+   "t": "梅",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0214",
+   "t": "梅枝",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0220",
+   "t": "鱗形",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0225",
+   "t": "雲林院",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0232",
+   "t": "江口",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0240",
+   "t": "江島",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0248",
+   "t": "箙",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0256",
+   "t": "老松",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0262",
+   "t": "大原御幸",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0272",
+   "t": "大江山",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0279",
+   "t": "大社",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0288",
+   "t": "項羽",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0295",
+   "t": "高野物狂",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0303",
+   "t": "杜若",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0308",
+   "t": "景淸",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0316",
+   "t": "柏崎",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0326",
+   "t": "春日龍神",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0334",
+   "t": "合浦",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0338",
+   "t": "葛城",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0346",
+   "t": "鐵輪",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0352",
+   "t": "兼平",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0359",
+   "t": "第二巻",
+   "l": 1
+  },
+  {
+   "id": "yokyoku-taikan-0359",
+   "t": "賀茂",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0366",
+   "t": "賀茂物狂",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0372",
+   "t": "通小町",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0380",
+   "t": "邯鄲",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0386",
+   "t": "咸陽宮",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0392",
+   "t": "菊慈童",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0396",
+   "t": "木會",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0400",
+   "t": "砧",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0408",
+   "t": "淸經",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0414",
+   "t": "祇王",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0421",
+   "t": "金札",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0428",
+   "t": "草薙",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0435",
+   "t": "國栖",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0443",
+   "t": "楠の露",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0448",
+   "t": "九世戶",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0455",
+   "t": "熊坂",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0461",
+   "t": "鞍馬天狗",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0470",
+   "t": "車僧",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0475",
+   "t": "呉服",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0483",
+   "t": "皇帝",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0490",
+   "t": "花月",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0495",
+   "t": "現在七面",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0504",
+   "t": "源氏供養",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0512",
+   "t": "絃上",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0521",
+   "t": "源太夫",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0529",
+   "t": "元服曾我",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0537",
+   "t": "小督",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0546",
+   "t": "小鍛治",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0555",
+   "t": "小袖曾我",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0561",
+   "t": "胡蝶",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0567",
+   "t": "戀重荷",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0575",
+   "t": "西行櫻",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0581",
+   "t": "草子洗小町",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0589",
+   "t": "逆矛",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0597",
+   "t": "鷺",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0601",
+   "t": "櫻川",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0612",
+   "t": "實盛",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0621",
+   "t": "佐保山",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0629",
+   "t": "三笑",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0635",
+   "t": "志賀",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0643",
+   "t": "七騎落",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0651",
+   "t": "自然居士",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0662",
+   "t": "猩々",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0665",
+   "t": "正尊",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0674",
+   "t": "石橋",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0679",
+   "t": "舍利",
+   "l": 2
+  },
+  {
+   "id": "yokyoku-taikan-0685",
+   "t": "春榮",
+   "l": 2
+  }
+ ],
  "blocks": [
   {
    "id": "yokyoku-taikan-0001",
@@ -19088,6 +19580,6 @@
   "yaku": 694,
   "editions": 2,
   "updated": "2026-12-19",
-  "updated_at": "2026-12-19T18:22:29+09:00"
+  "updated_at": "2026-12-19T18:25:56+09:00"
  }
 }
